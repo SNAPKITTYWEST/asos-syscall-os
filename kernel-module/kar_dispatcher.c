@@ -20,6 +20,7 @@
 
 #include "intent_schema.h"
 #include "ring_buffer.h"
+#include "intent_router.h"
 
 /* Global ring buffer (allocated at module init) */
 static struct IntentRing *global_intent_ring = NULL;
@@ -200,8 +201,11 @@ SYSCALL_DEFINE1(submit_system_intent, struct SystemIntent __user *, user_intent_
 
 static int __init kar_dispatcher_init(void)
 {
+    int ret;
+    struct RouterConfig router_config;
+
     pr_info("═══════════════════════════════════════════════════════\n");
-    pr_info("  ASOS Kernel Agent Runtime (KAR) Dispatcher v1.0\n");
+    pr_info("  ASOS Kernel Agent Runtime (KAR) Dispatcher v2.0\n");
     pr_info("  نظام التشغيل الوكيل السيادي\n");
     pr_info("  Author: Ahmad Ali Parr\n");
     pr_info("═══════════════════════════════════════════════════════\n");
@@ -213,10 +217,19 @@ static int __init kar_dispatcher_init(void)
         return -ENOMEM;
     }
 
+    /* Initialize intent router with worker pool */
+    router_config = (struct RouterConfig)DEFAULT_ROUTER_CONFIG;
+    ret = router_init(global_intent_ring, &router_config);
+    if (ret < 0) {
+        pr_err("KAR Dispatcher: failed to initialize router, error=%d\n", ret);
+        ring_buffer_destroy(global_intent_ring);
+        global_intent_ring = NULL;
+        return ret;
+    }
+
     pr_info("KAR Dispatcher: initialized successfully\n");
     pr_info("KAR Dispatcher: syscall 450 ready for intents\n");
-
-    /* TODO Phase 2: Start KAR worker thread pool */
+    pr_info("KAR Dispatcher: %u worker threads active\n", router_config.num_workers);
 
     return 0;
 }
@@ -225,7 +238,8 @@ static void __exit kar_dispatcher_exit(void)
 {
     pr_info("KAR Dispatcher: shutting down...\n");
 
-    /* TODO Phase 2: Stop KAR worker threads */
+    /* Shutdown router and worker threads */
+    router_shutdown();
 
     /* Destroy intent ring */
     if (global_intent_ring) {

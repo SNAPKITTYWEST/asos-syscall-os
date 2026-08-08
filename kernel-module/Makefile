@@ -6,7 +6,7 @@
 # License: Sovereign Source
 
 obj-m += asos_kar.o
-asos_kar-objs := kar_dispatcher.o ring_buffer.o
+asos_kar-objs := kar_dispatcher.o ring_buffer.o intent_router.o
 
 # Kernel build directory (adjust for your system)
 KERNEL_DIR ?= /lib/modules/$(shell uname -r)/build
