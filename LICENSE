@@ -1,0 +1,148 @@
+SOVEREIGN SOURCE LICENSE
+Version 1.0, 2026-08-08
+
+Copyright © 2026 Ahmad Ali Parr
+Copyright © 2026 SnapKitty Collective Limited FLP
+
+ASOS - Agentic Syscall Operating System
+نظام التشغيل الوكيل السيادي
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TERMS AND CONDITIONS
+
+1. DEFINITIONS
+
+"Software" refers to the ASOS operating system including all kernel modules,
+userspace libraries, Haskell policy engine, and associated documentation.
+
+"Sovereign Entity" means Ahmad Ali Parr, SnapKitty Collective Limited FLP,
+and any subsidiary or affiliated organization under the Bel Esprit D'Accord
+Irrevocable Trust.
+
+"Commercial Use" means any use intended for or directed toward commercial
+advantage or monetary compensation.
+
+2. GRANT OF RIGHTS
+
+Subject to the terms of this license, the Sovereign Entity hereby grants you
+a worldwide, royalty-free, non-exclusive license to:
+
+(a) Use the Software for educational, research, and non-commercial purposes
+(b) Study and analyze the Software's source code
+(c) Create derivative works for non-commercial research purposes
+(d) Share and distribute unmodified copies with this license intact
+
+3. RESTRICTIONS
+
+You may NOT:
+
+(a) Use the Software for commercial purposes without explicit written permission
+(b) Remove or alter any copyright notices, attribution, or license terms
+(c) Claim this work as your own or misrepresent its origins
+(d) Sublicense, sell, or transfer rights granted under this license
+(e) Use the Software in any way that competes with the Sovereign Entity's interests
+(f) Deploy the Software in production systems without written authorization
+
+4. COMMERCIAL LICENSING
+
+For commercial use, production deployment, or integration into proprietary
+systems, contact:
+
+  Ahmad Ali Parr
+  Email: ahmedparr93@gmail.com
+
+  Jessica (SnapKitty Project Manager)
+  Email: jessicalw34@gmail.com
+
+Commercial licenses are available under separate negotiated terms.
+
+5. ATTRIBUTION REQUIREMENTS
+
+Any use, modification, or distribution must include:
+
+- This complete license text
+- Copyright notice: "© 2026 Ahmad Ali Parr / SnapKitty Collective"
+- Acknowledgment in any academic papers or publications
+- Link to original repository: https://github.com/SNAPKITTYWEST/asos-syscall-os
+
+6. ACADEMIC USE
+
+Academic institutions and researchers may use this Software under the following
+additional terms:
+
+- Cite in any resulting publications or presentations
+- Acknowledge Ahmad Ali Parr as original architect
+- Share derivative research findings with the Sovereign Entity
+- Do not commercialize research outputs without separate license
+
+7. PATENT RIGHTS
+
+This license does NOT grant any patent rights. All patents, whether filed or
+pending, remain the exclusive property of the Sovereign Entity.
+
+8. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+In no event shall the Sovereign Entity be liable for any claim, damages, or
+other liability arising from the use of this Software.
+
+9. TERMINATION
+
+This license automatically terminates if you violate any of its terms. Upon
+termination, you must cease all use and destroy all copies of the Software.
+
+10. GOVERNING LAW
+
+This license is governed by the laws of the jurisdiction where the Bel Esprit
+D'Accord Irrevocable Trust is established.
+
+11. SOVEREIGN COMPUTING PRINCIPLES
+
+This Software embodies the principles of sovereign computing:
+
+- Intent-driven architecture (no syscalls, only intents)
+- Formal verification at every layer (Haskell policy engine)
+- Cryptographic proof obligations (BLAKE3 WORM chain)
+- Bilingual documentation (English and Arabic)
+- Mathematical governance (entropy bounds, trust nonces)
+
+These principles are integral to the Software's design and must be preserved
+in any derivative works.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+الترخيص السيادي للمصدر
+الإصدار 1.0، 2026-08-08
+
+حقوق النشر © 2026 أحمد علي بار
+حقوق النشر © 2026 SnapKitty Collective Limited FLP
+
+جميع الحقوق محفوظة.
+
+لأي استخدام تجاري أو نشر في أنظمة الإنتاج، يُرجى الاتصال:
+ahmedparr93@gmail.com
+
+═══════════════════════════════════════════════════════════════════════════════
+
+CONTACT INFORMATION
+
+Primary Author: Ahmad Ali Parr
+Email: ahmedparr93@gmail.com
+GitHub: https://github.com/SNAPKITTYWEST
+
+Project Manager: Jessica
+Email: jessicalw34@gmail.com
+
+Organization: SnapKitty Collective Limited FLP
+Trust: Bel Esprit D'Accord Irrevocable Trust
+
+═══════════════════════════════════════════════════════════════════════════════
+
+بُني بالرياضيات. محكوم بالبراهين. مختوم بالتشفير.
+Built with mathematics. Governed by proofs. Sealed with cryptography.
+
+END OF LICENSE
